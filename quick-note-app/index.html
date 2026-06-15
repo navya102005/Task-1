@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>📝 Quick Notes</h1>
+        <p>Capture your ideas instantly</p>
+    </div>
+
+    <div class="note-box">
+        <textarea
+            id="noteInput"
+            placeholder="Write your note here..."
+        ></textarea>
+
+        <button onclick="saveNote()">
+            Save Note
+        </button>
+    </div>
+
+    <div class="notes-section">
+        <h2>Saved Notes</h2>
+        <div id="notesContainer"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
